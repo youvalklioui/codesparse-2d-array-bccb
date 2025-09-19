@@ -1,0 +1,9 @@
+name: sparse-2d-array-bccb_env
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pytorch=2.5.1
+prefix: /home/projects/.conda/envs/sparse-2d-array-bccb_env
