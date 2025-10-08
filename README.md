@@ -1,4 +1,4 @@
-# Fast 2D Sparse Recovery with Sparse Arrays using BCCB Matrices
+# Fast Single-Snapshot Harmonic Recovery with 2D Sparse Arrays using BCCB Matrices
 
 This repository supplements the [paper](https://arxiv.org/pdf/2509.13592) "Fast Single-Snapshot Harmonic Recovery with 2D Sparse Arrays using BCCB Matrices". We implement computationally efficient versions of the ISTA, FISTA, and ADMM algorithms for the task of harmonic recovery using 2D sparse arrays. The fast implementations are based upon the use of 2D FFTs to efficiently compute matrix-vector products in which the matrices involved exhibit a BCCB structure. The reported runtime of the fast implementations is up to 100x lower compared to their regular counterpart.
 
